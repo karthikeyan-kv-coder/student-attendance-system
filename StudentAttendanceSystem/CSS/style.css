@@ -1,0 +1,293 @@
+﻿body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+}
+
+.header {
+    background: #2c3e50;
+    color: white;
+    padding: 10px;
+}
+
+    .header a {
+        color: white;
+        margin-right: 15px;
+        text-decoration: none;
+    }
+
+.content {
+    padding: 20px;
+}
+
+.box {
+    width: 300px;
+    margin: 100px auto;
+    background: white;
+    padding: 20px;
+    text-align: center;
+}
+
+input, select {
+    padding: 8px;
+    width: 220px;
+}
+
+    input[type=submit], button {
+        background-color: #3498db;
+        color: white;
+        border: none;
+        padding: 8px 15px;
+    }
+
+        input[type=submit]:hover, button:hover {
+            background-color: #2980b9;
+        }
+
+/* ===== GENERAL ===== */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+}
+
+/* ===== HEADER ===== */
+.header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px 20px;
+}
+
+    .header h2 {
+        margin: 0;
+        display: inline-block;
+    }
+
+    .header a {
+        color: white;
+        margin-left: 20px;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+        .header a:hover {
+            text-decoration: underline;
+        }
+
+    .header input[type=submit] {
+        float: right;
+        background-color: #e74c3c;
+        border: none;
+        color: white;
+        padding: 6px 12px;
+        cursor: pointer;
+    }
+
+/* ===== CONTENT ===== */
+.content {
+    padding: 30px;
+}
+
+/* ===== CARD ===== */
+.card {
+    background: white;
+    width: 350px;
+    padding: 20px;
+    margin: auto;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ===== INPUTS ===== */
+input[type=text], select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 6px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* ===== BUTTON ===== */
+button, input[type=submit] {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+    button:hover, input[type=submit]:hover {
+        background-color: #2980b9;
+    }
+
+/* ===== GRIDVIEW ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    background-color: #34495e;
+    color: white;
+    padding: 8px;
+}
+
+td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+body {
+    background: linear-gradient(to right, #667eea, #764ba2);
+    font-family: Arial;
+}
+
+.login-wrapper {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    background: #fff;
+    width: 350px;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+    .login-card h2 {
+        margin-bottom: 20px;
+    }
+
+.input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+    .btn:hover {
+        background: #2980b9;
+    }
+
+.error {
+    color: red;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.success-msg {
+    color: green;
+    font-weight: 600;
+    display: block;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.btn-center {
+    text-align: center;
+    margin-top: 15px;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.login-wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    background: #fff;
+    width: 350px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+    text-align: center;
+}
+
+.input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+    .btn:hover {
+        background: #2980b9;
+    }
+
+.error {
+    color: red;
+    font-size: 14px;
+    display: block;
+    margin-top: 8px;
+}
+
+.navbar {
+    background: #2c3e50;
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.menu a {
+    color: white;
+    margin-right: 20px;
+    text-decoration: none;
+}
+
+.logout-btn {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}

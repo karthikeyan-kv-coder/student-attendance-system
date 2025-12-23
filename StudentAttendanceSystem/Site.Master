@@ -1,0 +1,40 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true"
+    CodeBehind="Site.Master.cs"
+    Inherits="StudentAttendanceSystem.SiteMaster" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Student Attendance System</title>
+    <link href="CSS/style.css" rel="stylesheet" />
+</head>
+<body>
+<form runat="server">
+
+
+    <div class="navbar">
+    <span class="logo">Student Attendance System</span>
+
+    <div class="menu">
+        <a href="Attendance.aspx">Attendance</a>
+        <a href="ViewAttendance.aspx">View Attendance</a>
+        <asp:Button ID="Button1" runat="server"
+            Text="Logout" CssClass="logout-btn"
+            OnClick="btnLogout_Click"  CausesValidation="false"/>
+    </div>
+</div>
+
+
+
+
+
+
+   
+
+<div class="content">
+    <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+</div>
+
+</form>
+</body>
+</html>
